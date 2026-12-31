@@ -3,7 +3,7 @@
     "candidate": "Derrick Gowen, MBA",
     "version": 6,
     "generated_at": "2026-09-07T18:02:00-05:00",
-    "scheduler_last_run_at": "2026-12-31T06:12:30.449084+00:00",
+    "scheduler_last_run_at": "2026-12-31T19:48:36.003349+00:00",
     "audit_cadence": "Priority roles daily; other open roles every 3 days; GitHub HTTP/content check every 12 hours",
     "tracked_roles": 60,
     "open_actionable": 59,
@@ -53,7 +53,7 @@
       "verification_color": "green",
       "verification_note": "Automated HTTP/content check passed; no definitive closure signal found.",
       "source_group": "Original 30",
-      "last_checked_iso": "2026-12-28T22:23:04.160444+00:00",
+      "last_checked_iso": "2026-12-31T19:48:23.983168+00:00",
       "last_checked_display": "Sep 7, 2026 · 6:02 PM CT",
       "job_id": "DG-001",
       "source_wave": "Original 30",
@@ -79,12 +79,12 @@
       "audit_timestamp": "2026-09-07T18:02:00-05:00",
       "record_audited_at": "2026-09-07T18:02:00-05:00",
       "posting_status": "OPEN_VERIFIED",
-      "status_checked_at": "2026-12-28T22:23:04.160444+00:00",
+      "status_checked_at": "2026-12-31T19:48:23.983168+00:00",
       "status_check_source": "GitHub Action HTTP/content check",
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:21.782525+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:23.983168+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -108,9 +108,9 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:21.782525+00:00",
-      "last_http_status": 429,
-      "auto_check_state": "BLOCKED_429",
+      "last_http_check_at": "2026-12-31T19:48:23.983168+00:00",
+      "last_http_status": 200,
+      "auto_check_state": "OPEN_HTTP_OK",
       "last_http_error": "HTTPSConnectionPool(host='drivenbrands.wd1.myworkdayjobs.com', port=443): Read timed out."
     },
     {
@@ -181,7 +181,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:21.844457+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:24.331460+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -205,7 +205,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:21.844457+00:00",
+      "last_http_check_at": "2026-12-31T19:48:24.331460+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -277,7 +277,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:22.009799+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:24.664247+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -301,7 +301,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:22.009799+00:00",
+      "last_http_check_at": "2026-12-31T19:48:24.664247+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -373,7 +373,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:22.157102+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:25.001553+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -397,7 +397,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:22.157102+00:00",
+      "last_http_check_at": "2026-12-31T19:48:25.001553+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -469,7 +469,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:22.312683+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:25.405253+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -493,7 +493,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:22.312683+00:00",
+      "last_http_check_at": "2026-12-31T19:48:25.405253+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -566,7 +566,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:22.456888+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:25.543617+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -590,7 +590,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:22.456888+00:00",
+      "last_http_check_at": "2026-12-31T19:48:25.543617+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -663,7 +663,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:22.658029+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:25.697098+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -687,7 +687,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:22.658029+00:00",
+      "last_http_check_at": "2026-12-31T19:48:25.697098+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -760,7 +760,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:22.809308+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:25.837757+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -784,7 +784,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:22.809308+00:00",
+      "last_http_check_at": "2026-12-31T19:48:25.837757+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403",
       "last_http_error": "HTTPSConnectionPool(host='www.indeed.com', port=443): Read timed out. (read timeout=22)"
@@ -858,7 +858,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.007023+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:25.975381+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -882,7 +882,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.007023+00:00",
+      "last_http_check_at": "2026-12-31T19:48:25.975381+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -954,7 +954,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.098970+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:26.007566+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -978,7 +978,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.098970+00:00",
+      "last_http_check_at": "2026-12-31T19:48:26.007566+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1051,7 +1051,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.328445+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:26.189665+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1075,7 +1075,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.328445+00:00",
+      "last_http_check_at": "2026-12-31T19:48:26.189665+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1147,7 +1147,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.459961+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:26.335825+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1171,7 +1171,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.459961+00:00",
+      "last_http_check_at": "2026-12-31T19:48:26.335825+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1243,7 +1243,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.555850+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:26.476755+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1267,7 +1267,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.555850+00:00",
+      "last_http_check_at": "2026-12-31T19:48:26.476755+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1432,7 +1432,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.687189+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:26.914920+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1456,7 +1456,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.687189+00:00",
+      "last_http_check_at": "2026-12-31T19:48:26.914920+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1529,7 +1529,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.833657+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:27.073342+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1553,7 +1553,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.833657+00:00",
+      "last_http_check_at": "2026-12-31T19:48:27.073342+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1625,7 +1625,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:23.931882+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:27.191954+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1649,7 +1649,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:23.931882+00:00",
+      "last_http_check_at": "2026-12-31T19:48:27.191954+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1722,7 +1722,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:24.037803+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:27.323056+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1746,7 +1746,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:24.037803+00:00",
+      "last_http_check_at": "2026-12-31T19:48:27.323056+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1818,7 +1818,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:24.172750+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:27.470208+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1842,7 +1842,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:24.172750+00:00",
+      "last_http_check_at": "2026-12-31T19:48:27.470208+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1915,7 +1915,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:24.324577+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:27.618328+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -1939,7 +1939,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:24.324577+00:00",
+      "last_http_check_at": "2026-12-31T19:48:27.618328+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -1981,7 +1981,7 @@
       "verification_color": "green",
       "verification_note": "Automated HTTP/content check passed; no definitive closure signal found.",
       "source_group": "Original 30",
-      "last_checked_iso": "2026-12-31T06:12:24.425238+00:00",
+      "last_checked_iso": "2026-12-31T19:48:27.743504+00:00",
       "last_checked_display": "Sep 7, 2026 · 3:40 PM CT",
       "job_id": "DG-021",
       "source_wave": "Original 30",
@@ -2007,12 +2007,12 @@
       "audit_timestamp": "2026-09-07T15:40:00-05:00",
       "record_audited_at": "2026-09-07T15:40:00-05:00",
       "posting_status": "OPEN_VERIFIED",
-      "status_checked_at": "2026-12-31T06:12:24.425238+00:00",
+      "status_checked_at": "2026-12-31T19:48:27.743504+00:00",
       "status_check_source": "GitHub Action HTTP/content check",
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:24.425238+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:27.743504+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2036,7 +2036,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:24.425238+00:00",
+      "last_http_check_at": "2026-12-31T19:48:27.743504+00:00",
       "last_http_status": 200,
       "auto_check_state": "OPEN_HTTP_OK"
     },
@@ -2108,7 +2108,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:25.633842+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:29.207418+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2132,7 +2132,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:25.633842+00:00",
+      "last_http_check_at": "2026-12-31T19:48:29.207418+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2204,7 +2204,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:25.763776+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:29.362744+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2228,7 +2228,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:25.763776+00:00",
+      "last_http_check_at": "2026-12-31T19:48:29.362744+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2300,7 +2300,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:25.845862+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:29.503255+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2324,7 +2324,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:25.845862+00:00",
+      "last_http_check_at": "2026-12-31T19:48:29.503255+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2397,7 +2397,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:25.952974+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:29.640476+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2421,7 +2421,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:25.952974+00:00",
+      "last_http_check_at": "2026-12-31T19:48:29.640476+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2493,7 +2493,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.039032+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:29.767098+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2517,7 +2517,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.039032+00:00",
+      "last_http_check_at": "2026-12-31T19:48:29.767098+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2589,7 +2589,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.131514+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:29.895762+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2613,7 +2613,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.131514+00:00",
+      "last_http_check_at": "2026-12-31T19:48:29.895762+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2685,7 +2685,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.304629+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:30.021567+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2709,7 +2709,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.304629+00:00",
+      "last_http_check_at": "2026-12-31T19:48:30.021567+00:00",
       "last_http_status": 429,
       "auto_check_state": "BLOCKED_429"
     },
@@ -2781,7 +2781,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.659113+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:30.607245+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2805,7 +2805,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.659113+00:00",
+      "last_http_check_at": "2026-12-31T19:48:30.607245+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2878,7 +2878,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.757367+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:30.737950+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2902,7 +2902,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.757367+00:00",
+      "last_http_check_at": "2026-12-31T19:48:30.737950+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -2975,7 +2975,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.843594+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:30.879513+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -2999,7 +2999,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.843594+00:00",
+      "last_http_check_at": "2026-12-31T19:48:30.879513+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3072,7 +3072,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:26.937902+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.008523+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3096,7 +3096,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:26.937902+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.008523+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3169,7 +3169,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.101077+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.336539+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3193,7 +3193,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.101077+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.336539+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3266,7 +3266,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.177573+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.456716+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3290,7 +3290,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.177573+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.456716+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3363,7 +3363,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.251730+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.583632+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3387,7 +3387,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.251730+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.583632+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3460,7 +3460,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.339905+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.708716+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3484,7 +3484,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.339905+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.708716+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3557,7 +3557,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.432657+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.839843+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3581,7 +3581,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.432657+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.839843+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3654,7 +3654,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.526960+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:31.969219+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3678,7 +3678,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.526960+00:00",
+      "last_http_check_at": "2026-12-31T19:48:31.969219+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3751,7 +3751,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.705495+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:32.298255+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3775,7 +3775,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.705495+00:00",
+      "last_http_check_at": "2026-12-31T19:48:32.298255+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3848,7 +3848,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.813672+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:32.428120+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3872,7 +3872,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.813672+00:00",
+      "last_http_check_at": "2026-12-31T19:48:32.428120+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -3945,7 +3945,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:27.970307+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:32.569398+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -3969,7 +3969,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:27.970307+00:00",
+      "last_http_check_at": "2026-12-31T19:48:32.569398+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4042,7 +4042,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.069404+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:32.697363+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4066,7 +4066,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.069404+00:00",
+      "last_http_check_at": "2026-12-31T19:48:32.697363+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4139,7 +4139,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.138031+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:32.849605+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4163,7 +4163,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.138031+00:00",
+      "last_http_check_at": "2026-12-31T19:48:32.849605+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4236,7 +4236,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.286786+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:33.280756+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4260,7 +4260,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.286786+00:00",
+      "last_http_check_at": "2026-12-31T19:48:33.280756+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4333,7 +4333,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.378871+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:33.404759+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4357,7 +4357,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.378871+00:00",
+      "last_http_check_at": "2026-12-31T19:48:33.404759+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4431,7 +4431,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.462478+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:33.537090+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4455,7 +4455,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.462478+00:00",
+      "last_http_check_at": "2026-12-31T19:48:33.537090+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4529,7 +4529,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.585455+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:33.672686+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4553,7 +4553,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.585455+00:00",
+      "last_http_check_at": "2026-12-31T19:48:33.672686+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4626,7 +4626,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.713780+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:33.827826+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4650,7 +4650,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.713780+00:00",
+      "last_http_check_at": "2026-12-31T19:48:33.827826+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4724,7 +4724,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.845423+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:34.170099+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4748,7 +4748,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.845423+00:00",
+      "last_http_check_at": "2026-12-31T19:48:34.170099+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403",
       "last_http_error": "HTTPSConnectionPool(host='to.indeed.com', port=443): Read timed out. (read timeout=22)"
@@ -4822,7 +4822,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:28.972819+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:34.551500+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4846,7 +4846,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:28.972819+00:00",
+      "last_http_check_at": "2026-12-31T19:48:34.551500+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -4919,7 +4919,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:29.091555+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:34.689223+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -4943,7 +4943,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:29.091555+00:00",
+      "last_http_check_at": "2026-12-31T19:48:34.689223+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5016,7 +5016,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:29.278577+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:34.834431+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5040,7 +5040,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:29.278577+00:00",
+      "last_http_check_at": "2026-12-31T19:48:34.834431+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5114,7 +5114,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:29.398479+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:34.984502+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5138,7 +5138,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:29.398479+00:00",
+      "last_http_check_at": "2026-12-31T19:48:34.984502+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5211,7 +5211,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:29.561870+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.123271+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5235,7 +5235,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:29.561870+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.123271+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5308,7 +5308,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:29.748340+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.263102+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5332,7 +5332,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:29.748340+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.263102+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5406,7 +5406,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:29.872472+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.404446+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5430,7 +5430,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:29.872472+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.404446+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5504,7 +5504,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:30.008114+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.545755+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5528,7 +5528,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:30.008114+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.545755+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5601,7 +5601,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:30.142090+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.692953+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5625,7 +5625,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:30.142090+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.692953+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5698,7 +5698,7 @@
       "audit_schedule_kind": "OPEN_PRIORITY",
       "audit_cadence_days": 1,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:30.268914+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.839529+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5722,7 +5722,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:30.268914+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.839529+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     },
@@ -5795,7 +5795,7 @@
       "audit_schedule_kind": "OPEN_SELECTIVE",
       "audit_cadence_days": 3,
       "scheduler_build_timestamp": "2026-09-07T18:02:00-05:00",
-      "scheduler_last_run_at": "2026-12-31T06:12:30.303636+00:00",
+      "scheduler_last_run_at": "2026-12-31T19:48:35.870784+00:00",
       "zombie": false,
       "zombie_business_days": null,
       "posting_status_history": [
@@ -5819,7 +5819,7 @@
       "last_contact_date": "",
       "follow_up_date": "",
       "interview_stage_notes": "",
-      "last_http_check_at": "2026-12-31T06:12:30.303636+00:00",
+      "last_http_check_at": "2026-12-31T19:48:35.870784+00:00",
       "last_http_status": 403,
       "auto_check_state": "BLOCKED_403"
     }
